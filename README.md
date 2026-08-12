@@ -1,3 +1,5 @@
+
+
 # nuxt3-pnpm-monorepo
 
 > Example of nuxt3 monorepo using pnpm. Currently works only with the
@@ -32,8 +34,7 @@ apps, add it either as a workspace devDependency or dependency.
 Create a new project in the `apps` directory, and remove any devDependencies
 or dependencies from the `package.json` file, which are already included in
 the root `package.json`. I already made `@vueuse`, `pinia` and `@unocss` 
-available for all nuxt apps. So you just need to add them to `nuxt.config.
-ts` modules.
+available for all nuxt apps. So you just need to add them to `nuxt.config.ts` modules.
 
 Don't forget to add the required scripts which you would like to run from
 the root `package.json`. Then you can filter the nuxt app and run the exact
